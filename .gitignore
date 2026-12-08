@@ -1,0 +1,27 @@
+# Data never goes in the repo
+data/
+*.zip
+*.csv
+*.parquet
+
+# Secrets
+.env
+.databrickscfg
+secrets/
+
+# Python and local artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.databricks/
+mlruns/
+checkpoints/
+*.pt
+*.safetensors
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
